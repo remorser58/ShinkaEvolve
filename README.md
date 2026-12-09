@@ -1,19 +1,3 @@
-<!-- repository-guide:start -->
-**ShinkaEvolve**
-
-[English](https://github.com/remorser58/ShinkaEvolve/blob/main/README.en.md) · [日本語](https://github.com/remorser58/ShinkaEvolve/blob/main/README.ja.md) · [한국어](https://github.com/remorser58/ShinkaEvolve/blob/main/README.ko.md) · [简体中文](https://github.com/remorser58/ShinkaEvolve/blob/main/README.zh-CN.md)
-
-ShinkaEvolve combines LLM-generated program changes with evolutionary search and evaluator feedback to explore and improve scientific code.
-
-**日本語:** ShinkaEvolve は、LLM によるプログラム変更、進化的探索、評価器からのフィードバックを組み合わせ、科学計算コードの改善候補を探索するフレームワークです。
-
-**한국어:** ShinkaEvolve는 LLM이 제안하는 프로그램 변경, 진화 탐색과 평가기 피드백을 결합하여 과학 계산 코드의 개선 후보를 탐색하는 프레임워크입니다.
-
-**简体中文:** ShinkaEvolve 将 LLM 生成的程序修改、进化搜索和评估器反馈结合起来，探索科学计算代码的改进方案。
-
-This is [remorser58/ShinkaEvolve](https://github.com/remorser58/ShinkaEvolve), a public fork of [SakanaAI/ShinkaEvolve](https://github.com/SakanaAI/ShinkaEvolve). Upstream credits, release links and licensing remain in the original documentation below.
-<!-- repository-guide:end -->
-
 <h1 align="center">
   <a href="https://github.com/SakanaAI/ShinkaEvolve"><img src="https://raw.githubusercontent.com/SakanaAI/ShinkaEvolve/main/shinka/favicon.png" width="180" /></a><br>
   <b><code>ShinkaEvolve</code>: Towards Open-Ended and Sample-Efficient Program Evolution 🧬</b><br>
